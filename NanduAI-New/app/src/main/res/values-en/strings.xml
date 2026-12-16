@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nandu Patel AI</string>
+    <string name="tagline">Your AI companion</string>
+    <string name="welcome_message">Hello! I am Nandu Patel AI. How can I help you today?</string>
+    <string name="message_hint">Write a message...</string>
+    <string name="send">Send</string>
+    <string name="sending">Thinking...</string>
+    <string name="clear_chat">Clear chat</string>
+    <string name="clear_chat_title">Clear chat?</string>
+    <string name="clear_chat_confirm">This will remove the entire chat history.</string>
+    <string name="settings">Settings</string>
+    <string name="api_key_label">Anthropic API key</string>
+    <string name="api_key_hint">sk-ant-...</string>
+    <string name="api_key_note">Your key is stored on this device. API usage may incur charges on your account.</string>
+    <string name="language_label">App language</string>
+    <string name="language_hindi">Hindi</string>
+    <string name="language_english">English</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="settings_saved">Settings saved.</string>
+    <string name="add_api_key_first">Add your API key in Settings first.</string>
+    <string name="chat_error">Could not get a reply. Please try again.</string>
+    <string name="api_error">API error</string>
+    <string name="empty_response">The AI returned an empty response.</string>
+    <string name="history_load_error">Could not read the previous chat history.</string>
+</resources>

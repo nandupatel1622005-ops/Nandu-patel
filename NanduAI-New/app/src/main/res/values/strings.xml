@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nandu Patel AI</string>
+    <string name="tagline">Aapka AI saathi</string>
+    <string name="welcome_message">Namaste! Main Nandu Patel AI hoon. Aaj main aapki kya madad kar sakta hoon?</string>
+    <string name="message_hint">Apna message likhein...</string>
+    <string name="send">Bhejein</string>
+    <string name="sending">Soch raha hoon...</string>
+    <string name="clear_chat">Chat saaf karein</string>
+    <string name="clear_chat_title">Chat saaf karein?</string>
+    <string name="clear_chat_confirm">Is chat ka poora history mita diya jayega.</string>
+    <string name="settings">Settings</string>
+    <string name="api_key_label">Anthropic API key</string>
+    <string name="api_key_hint">sk-ant-...</string>
+    <string name="api_key_note">Aapki key isi device par save hoti hai. API usage ka charge aapke account par ho sakta hai.</string>
+    <string name="language_label">App ki bhasha</string>
+    <string name="language_hindi">Hindi</string>
+    <string name="language_english">English</string>
+    <string name="save">Save karein</string>
+    <string name="cancel">Radd karein</string>
+    <string name="settings_saved">Settings save ho gayi.</string>
+    <string name="add_api_key_first">Pehle Settings mein apni API key dalein.</string>
+    <string name="chat_error">Jawab nahi mil saka. Dobara koshish karein.</string>
+    <string name="api_error">API error</string>
+    <string name="empty_response">AI se khaali jawab mila.</string>
+    <string name="history_load_error">Purani chat history nahi padh saki.</string>
+</resources>
